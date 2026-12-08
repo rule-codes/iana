@@ -1,6 +1,0 @@
-description: "Shared root namespace for the registries and databases the Internet Assigned Numbers Authority keeps."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: IANA
-class: standard
