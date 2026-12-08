@@ -3,4 +3,4 @@ homepage: "https://rule.codes"
 readme:
   family: E
 embedded-target: IANA
-layer: standards
+class: standard
